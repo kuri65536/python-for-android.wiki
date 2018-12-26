@@ -1,0 +1,1 @@
+[https://github.com/kuri65536/python-for-android.wiki.git](https://github.com/kuri65536/python-for-android.wiki.git)
